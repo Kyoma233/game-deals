@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T07:31:49.714Z",
+  "updated": "2026-12-04T16:39:33.873Z",
   "series": {
     "app:40700": {
       "title": "机械迷城-标准版",
@@ -17790,7 +17790,7 @@
       }
     },
     "app:3010": {
-      "title": "劲爆拉力赛-极限版",
+      "title": "劲爆拉力赛-标准版",
       "days": {
         "2026-11-16": {
           "cny": 3.9,
@@ -19019,7 +19019,7 @@
       }
     },
     "app:1830630": {
-      "title": "越野之旅2-豪华版",
+      "title": "越野之旅2-标准版",
       "days": {
         "2026-11-16": {
           "cny": 7.7,
@@ -19884,6 +19884,10 @@
         "2026-11-17": {
           "cny": 9.1,
           "usd": null
+        },
+        "2026-12-04": {
+          "cny": 9.1,
+          "usd": null
         }
       }
     },
@@ -19956,6 +19960,10 @@
           "usd": null
         },
         "2026-11-17": {
+          "cny": 6.76,
+          "usd": null
+        },
+        "2026-12-04": {
           "cny": 6.76,
           "usd": null
         }
@@ -39717,7 +39725,7 @@
       }
     },
     "app:920210": {
-      "title": "乐高星球大战：天行者传奇-豪华版",
+      "title": "乐高星球大战：天行者传奇-DLC-角色收集包 1 & 2",
       "days": {
         "2026-11-24": {
           "cny": 7.8,
@@ -45843,7 +45851,7 @@
       "title": "浣熊模拟器 / Dumpster Gang",
       "days": {
         "2026-12-04": {
-          "cny": 25,
+          "cny": 21.82,
           "usd": null
         }
       }
@@ -46159,6 +46167,231 @@
       "days": {
         "2026-12-04": {
           "cny": 32,
+          "usd": null
+        }
+      }
+    },
+    "app:1623730": {
+      "title": "Palworld / 幻兽帕鲁",
+      "days": {
+        "2026-12-04": {
+          "cny": 75.6,
+          "usd": null
+        }
+      }
+    },
+    "app:4560830": {
+      "title": "Terminal Drift",
+      "days": {
+        "2026-12-04": {
+          "cny": 35.64,
+          "usd": null
+        }
+      }
+    },
+    "app:4832370": {
+      "title": "Rogoz Fishing",
+      "days": {
+        "2026-12-04": {
+          "cny": 22.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5606190": {
+      "title": "101 Cats: Hamburg",
+      "days": {
+        "2026-12-04": {
+          "cny": 3,
+          "usd": null
+        }
+      }
+    },
+    "app:4833220": {
+      "title": "地牢刷金团",
+      "days": {
+        "2026-12-04": {
+          "cny": 19.6,
+          "usd": null
+        }
+      }
+    },
+    "app:5446500": {
+      "title": "Hook & Loot",
+      "days": {
+        "2026-12-04": {
+          "cny": 19.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5385210": {
+      "title": "DeskDash: Desktop Widgets",
+      "days": {
+        "2026-12-04": {
+          "cny": 35.1,
+          "usd": null
+        }
+      }
+    },
+    "app:5550610": {
+      "title": "Murder Sudoku: The Brinkhaven Cases",
+      "days": {
+        "2026-12-04": {
+          "cny": 9.6,
+          "usd": null
+        }
+      }
+    },
+    "app:4914230": {
+      "title": "A Tidy Konbini",
+      "days": {
+        "2026-12-04": {
+          "cny": 9,
+          "usd": null
+        }
+      }
+    },
+    "app:5488190": {
+      "title": "Grave Wire",
+      "days": {
+        "2026-12-04": {
+          "cny": 29.75,
+          "usd": null
+        }
+      }
+    },
+    "app:5537150": {
+      "title": "Spire Song",
+      "days": {
+        "2026-12-04": {
+          "cny": 19.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5479330": {
+      "title": "X-Force Genesis 2",
+      "days": {
+        "2026-12-04": {
+          "cny": 18.7,
+          "usd": null
+        }
+      }
+    },
+    "app:757550": {
+      "title": "Football Story",
+      "days": {
+        "2026-12-04": {
+          "cny": 41.9,
+          "usd": null
+        }
+      }
+    },
+    "app:3589430": {
+      "title": "海蒂的馈赠：大山在呼唤",
+      "days": {
+        "2026-12-04": {
+          "cny": 51.85,
+          "usd": null
+        }
+      }
+    },
+    "app:5384260": {
+      "title": "Coloratis",
+      "days": {
+        "2026-12-04": {
+          "cny": 18.7,
+          "usd": null
+        }
+      }
+    },
+    "app:5562520": {
+      "title": "七蚀录",
+      "days": {
+        "2026-12-04": {
+          "cny": 32.9,
+          "usd": null
+        }
+      }
+    },
+    "app:5082300": {
+      "title": "No Card Feelings",
+      "days": {
+        "2026-12-04": {
+          "cny": 17.1,
+          "usd": null
+        }
+      }
+    },
+    "app:5127890": {
+      "title": "Secret Shelf: Collectible Shop Simulator",
+      "days": {
+        "2026-12-04": {
+          "cny": 29.75,
+          "usd": null
+        }
+      }
+    },
+    "app:4141410": {
+      "title": "Venture Pals",
+      "days": {
+        "2026-12-04": {
+          "cny": 18.7,
+          "usd": null
+        }
+      }
+    },
+    "app:5611850": {
+      "title": "新手牙医模拟器",
+      "days": {
+        "2026-12-04": {
+          "cny": 11.7,
+          "usd": null
+        }
+      }
+    },
+    "app:5178270": {
+      "title": "AI Startup Simulator",
+      "days": {
+        "2026-12-04": {
+          "cny": 29.75,
+          "usd": null
+        }
+      }
+    },
+    "app:5427110": {
+      "title": "Lost Bitcoin",
+      "days": {
+        "2026-12-04": {
+          "cny": 22.4,
+          "usd": null
+        }
+      }
+    },
+    "app:4984680": {
+      "title": "Star Claw",
+      "days": {
+        "2026-12-04": {
+          "cny": 19.6,
+          "usd": null
+        }
+      }
+    },
+    "app:4862000": {
+      "title": "COLONY 2",
+      "days": {
+        "2026-12-04": {
+          "cny": 28.05,
+          "usd": null
+        }
+      }
+    },
+    "app:5208930": {
+      "title": "Room Movers",
+      "days": {
+        "2026-12-04": {
+          "cny": 27.2,
           "usd": null
         }
       }
