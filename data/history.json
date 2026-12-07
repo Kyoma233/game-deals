@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T01:44:37.828Z",
+  "updated": "2026-12-07T14:40:55.204Z",
   "series": {
     "app:40700": {
       "title": "机械迷城-标准版",
@@ -1923,7 +1923,7 @@
       }
     },
     "app:274520": {
-      "title": "阴暗森林-Epic平台激活-标准版",
+      "title": "阴暗森林-标准版",
       "days": {
         "2026-11-16": {
           "cny": 5.9,
@@ -20922,7 +20922,7 @@
       }
     },
     "app:3010": {
-      "title": "劲爆拉力赛-标准版",
+      "title": "劲爆拉力赛-极限版",
       "days": {
         "2026-11-16": {
           "cny": 3.9,
@@ -22431,7 +22431,7 @@
       }
     },
     "app:1830630": {
-      "title": "越野之旅2-豪华版",
+      "title": "越野之旅2-标准版",
       "days": {
         "2026-11-16": {
           "cny": 7.7,
@@ -25329,6 +25329,10 @@
           "usd": null
         },
         "2026-12-05": {
+          "cny": 9,
+          "usd": null
+        },
+        "2026-12-07": {
           "cny": 9,
           "usd": null
         }
@@ -42055,6 +42059,10 @@
         "2026-12-01": {
           "cny": 7,
           "usd": null
+        },
+        "2026-12-07": {
+          "cny": 7,
+          "usd": null
         }
       }
     },
@@ -43613,7 +43621,7 @@
       }
     },
     "app:920210": {
-      "title": "乐高星球大战：天行者传奇-DLC-角色收集包 1 & 2",
+      "title": "乐高星球大战：天行者传奇-豪华版",
       "days": {
         "2026-11-24": {
           "cny": 7.8,
@@ -50312,6 +50320,10 @@
         "2026-12-05": {
           "cny": 149.55,
           "usd": null
+        },
+        "2026-12-07": {
+          "cny": 149.55,
+          "usd": null
         }
       }
     },
@@ -50323,6 +50335,10 @@
           "usd": null
         },
         "2026-12-05": {
+          "cny": 148.5,
+          "usd": null
+        },
+        "2026-12-07": {
           "cny": 148.5,
           "usd": null
         }
@@ -50667,6 +50683,10 @@
           "usd": null
         },
         "2026-12-06": {
+          "cny": 75.6,
+          "usd": null
+        },
+        "2026-12-07": {
           "cny": 75.6,
           "usd": null
         }
@@ -51928,6 +51948,312 @@
       "days": {
         "2026-12-07": {
           "cny": 10.27,
+          "usd": null
+        }
+      }
+    },
+    "app:5238110": {
+      "title": "Roll N' Rage",
+      "days": {
+        "2026-12-07": {
+          "cny": 23.25,
+          "usd": null
+        }
+      }
+    },
+    "app:4838650": {
+      "title": "The Cardian - Light the Shrines",
+      "days": {
+        "2026-12-07": {
+          "cny": 25.6,
+          "usd": null
+        }
+      }
+    },
+    "app:4139890": {
+      "title": "TROLLHEIM: GNOMES",
+      "days": {
+        "2026-12-07": {
+          "cny": 70.4,
+          "usd": null
+        }
+      }
+    },
+    "app:3284200": {
+      "title": "Muri: Wildwoods",
+      "days": {
+        "2026-12-07": {
+          "cny": 42.49,
+          "usd": null
+        }
+      }
+    },
+    "app:3462780": {
+      "title": "Bee Space",
+      "days": {
+        "2026-12-07": {
+          "cny": 63,
+          "usd": null
+        }
+      }
+    },
+    "app:2704780": {
+      "title": "Hyper Gravity",
+      "days": {
+        "2026-12-07": {
+          "cny": 35.1,
+          "usd": null
+        }
+      }
+    },
+    "app:4347770": {
+      "title": "Fiets-Together",
+      "days": {
+        "2026-12-07": {
+          "cny": 29.7,
+          "usd": null
+        }
+      }
+    },
+    "app:5023180": {
+      "title": "Fary-Clary!",
+      "days": {
+        "2026-12-07": {
+          "cny": 6.6,
+          "usd": null
+        }
+      }
+    },
+    "app:5535150": {
+      "title": "Dose of Order: Pharmacy Tidy Up",
+      "days": {
+        "2026-12-07": {
+          "cny": 17.1,
+          "usd": null
+        }
+      }
+    },
+    "app:5490760": {
+      "title": "Trisfera",
+      "days": {
+        "2026-12-07": {
+          "cny": 26.35,
+          "usd": null
+        }
+      }
+    },
+    "app:5572360": {
+      "title": "OverWorked: Santa's Workshop",
+      "days": {
+        "2026-12-07": {
+          "cny": 15.2,
+          "usd": null
+        }
+      }
+    },
+    "app:4652090": {
+      "title": "ホワイトノウェイ（Stay on the white lines）",
+      "days": {
+        "2026-12-07": {
+          "cny": 20.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5563130": {
+      "title": "Too Fun",
+      "days": {
+        "2026-12-07": {
+          "cny": 15.2,
+          "usd": null
+        }
+      }
+    },
+    "app:5330350": {
+      "title": "我在撒哈拉数沙",
+      "days": {
+        "2026-12-07": {
+          "cny": 6,
+          "usd": null
+        }
+      }
+    },
+    "app:4846880": {
+      "title": "Dogfight Era: Origins",
+      "days": {
+        "2026-12-07": {
+          "cny": 17.1,
+          "usd": null
+        }
+      }
+    },
+    "app:3989220": {
+      "title": "人人快跑：返场",
+      "days": {
+        "2026-12-07": {
+          "cny": 17.6,
+          "usd": null
+        }
+      }
+    },
+    "app:4696280": {
+      "title": "Death by Taxes",
+      "days": {
+        "2026-12-07": {
+          "cny": 19.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5191240": {
+      "title": "Tidy Up The Christmas Shop",
+      "days": {
+        "2026-12-07": {
+          "cny": 17.6,
+          "usd": null
+        }
+      }
+    },
+    "app:3749760": {
+      "title": "出摊啦！我的寿司餐车",
+      "days": {
+        "2026-12-07": {
+          "cny": 31,
+          "usd": null
+        }
+      }
+    },
+    "app:5355930": {
+      "title": "Retro Game Collector Simulator",
+      "days": {
+        "2026-12-07": {
+          "cny": 38.25,
+          "usd": null
+        }
+      }
+    },
+    "app:4794280": {
+      "title": "VTC - Voice To Chat",
+      "days": {
+        "2026-12-07": {
+          "cny": 10.4,
+          "usd": null
+        }
+      }
+    },
+    "app:4577740": {
+      "title": "Nail It Or Fail It",
+      "days": {
+        "2026-12-07": {
+          "cny": 17.16,
+          "usd": null
+        }
+      }
+    },
+    "app:5534140": {
+      "title": "Retro Party",
+      "days": {
+        "2026-12-07": {
+          "cny": 21.25,
+          "usd": null
+        }
+      }
+    },
+    "app:5541770": {
+      "title": "Pro Football GM 2026",
+      "days": {
+        "2026-12-07": {
+          "cny": 37.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5555520": {
+      "title": "引爆数字 (DETONUMBER!)",
+      "days": {
+        "2026-12-07": {
+          "cny": 10.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5616510": {
+      "title": "Stellar Mage",
+      "days": {
+        "2026-12-07": {
+          "cny": 22.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5630660": {
+      "title": "ChopZPT",
+      "days": {
+        "2026-12-07": {
+          "cny": 17.1,
+          "usd": null
+        }
+      }
+    },
+    "t:鬼武者wayofthesword": {
+      "title": "鬼武者 Way of the Sword",
+      "days": {
+        "2026-12-07": {
+          "cny": 238.4,
+          "usd": null
+        }
+      }
+    },
+    "t:生化危机安魂曲": {
+      "title": "生化危机：安魂曲",
+      "days": {
+        "2026-12-07": {
+          "cny": 198.36,
+          "usd": null
+        }
+      }
+    },
+    "t:识质存在": {
+      "title": "识质存在",
+      "days": {
+        "2026-12-07": {
+          "cny": 176.88,
+          "usd": null
+        }
+      }
+    },
+    "t:空之轨迹the1st": {
+      "title": "空之轨迹 the 1st",
+      "days": {
+        "2026-12-07": {
+          "cny": 149,
+          "usd": null
+        }
+      }
+    },
+    "t:静谧田园": {
+      "title": "静谧田园",
+      "days": {
+        "2026-12-07": {
+          "cny": 190.4,
+          "usd": null
+        }
+      }
+    },
+    "app:914010": {
+      "title": "火车站改造王-标准版",
+      "days": {
+        "2026-12-07": {
+          "cny": 5.76,
+          "usd": null
+        }
+      }
+    },
+    "app:761620": {
+      "title": "旁观者2-标准版 ",
+      "days": {
+        "2026-12-07": {
+          "cny": 6.8,
           "usd": null
         }
       }
