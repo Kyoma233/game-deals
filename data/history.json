@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T04:48:13.984Z",
+  "updated": "2026-12-08T20:00:36.154Z",
   "series": {
     "app:40700": {
       "title": "机械迷城-标准版",
@@ -1327,6 +1327,10 @@
         "2026-12-07": {
           "cny": 5.6,
           "usd": null
+        },
+        "2026-12-08": {
+          "cny": 5.6,
+          "usd": null
         }
       }
     },
@@ -1939,7 +1943,7 @@
       }
     },
     "app:274520": {
-      "title": "阴暗森林-标准版",
+      "title": "阴暗森林-Epic平台激活-标准版",
       "days": {
         "2026-11-16": {
           "cny": 5.9,
@@ -2156,6 +2160,10 @@
           "usd": null
         },
         "2026-12-07": {
+          "cny": 14.9,
+          "usd": null
+        },
+        "2026-12-08": {
           "cny": 14.9,
           "usd": null
         }
@@ -2601,6 +2609,10 @@
           "usd": null
         },
         "2026-12-07": {
+          "cny": 4.8,
+          "usd": null
+        },
+        "2026-12-08": {
           "cny": 4.8,
           "usd": null
         }
@@ -4796,6 +4808,10 @@
           "usd": null
         },
         "2026-12-07": {
+          "cny": 7,
+          "usd": null
+        },
+        "2026-12-08": {
           "cny": 7,
           "usd": null
         }
@@ -8877,6 +8893,10 @@
           "usd": null
         },
         "2026-12-07": {
+          "cny": 7,
+          "usd": null
+        },
+        "2026-12-08": {
           "cny": 7,
           "usd": null
         }
@@ -15735,7 +15755,7 @@
           "usd": null
         },
         "2026-12-08": {
-          "cny": 3.6,
+          "cny": 3.3,
           "usd": null
         }
       }
@@ -18678,6 +18698,10 @@
         "2026-12-07": {
           "cny": 5.2,
           "usd": null
+        },
+        "2026-12-08": {
+          "cny": 5.2,
+          "usd": null
         }
       }
     },
@@ -19114,7 +19138,7 @@
       }
     },
     "app:322680": {
-      "title": "黑洞-标准版",
+      "title": "黑洞-完整版",
       "days": {
         "2026-11-16": {
           "cny": 3.6,
@@ -19573,6 +19597,10 @@
           "usd": null
         },
         "2026-12-07": {
+          "cny": 10.8,
+          "usd": null
+        },
+        "2026-12-08": {
           "cny": 10.8,
           "usd": null
         }
@@ -23093,7 +23121,7 @@
       }
     },
     "app:249650": {
-      "title": "黑色守卫-豪华版",
+      "title": "黑色守卫-标准版",
       "days": {
         "2026-11-16": {
           "cny": 5.9,
@@ -25321,6 +25349,10 @@
           "usd": null
         },
         "2026-11-17": {
+          "cny": 8.7,
+          "usd": null
+        },
+        "2026-12-08": {
           "cny": 8.7,
           "usd": null
         }
@@ -34664,6 +34696,10 @@
         "2026-11-26": {
           "cny": 186,
           "usd": null
+        },
+        "2026-12-08": {
+          "cny": 186,
+          "usd": null
         }
       }
     },
@@ -42908,6 +42944,10 @@
         "2026-11-30": {
           "cny": 3.75,
           "usd": null
+        },
+        "2026-12-08": {
+          "cny": 3.75,
+          "usd": null
         }
       }
     },
@@ -46661,6 +46701,10 @@
           "usd": null
         },
         "2026-12-07": {
+          "cny": 2.2,
+          "usd": null
+        },
+        "2026-12-08": {
           "cny": 2.2,
           "usd": null
         }
@@ -50475,6 +50519,10 @@
         "2026-12-07": {
           "cny": 4.2,
           "usd": null
+        },
+        "2026-12-08": {
+          "cny": 4.2,
+          "usd": null
         }
       }
     },
@@ -54041,6 +54089,213 @@
       "days": {
         "2026-12-08": {
           "cny": 6.3,
+          "usd": null
+        }
+      }
+    },
+    "app:320240": {
+      "title": "We Happy Few",
+      "days": {
+        "2026-12-08": {
+          "cny": 62,
+          "usd": null
+        }
+      }
+    },
+    "app:5363310": {
+      "title": "Echoes of Another Sky",
+      "days": {
+        "2026-12-08": {
+          "cny": 31.5,
+          "usd": null
+        }
+      }
+    },
+    "app:5026980": {
+      "title": "My Snake Likes Apples",
+      "days": {
+        "2026-12-08": {
+          "cny": 11.7,
+          "usd": null
+        }
+      }
+    },
+    "app:4530230": {
+      "title": "Loop One: Done",
+      "days": {
+        "2026-12-08": {
+          "cny": 47.2,
+          "usd": null
+        }
+      }
+    },
+    "app:5586130": {
+      "title": "Sluismaker",
+      "days": {
+        "2026-12-08": {
+          "cny": 11.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5219760": {
+      "title": "Toñita",
+      "days": {
+        "2026-12-08": {
+          "cny": 9.75,
+          "usd": null
+        }
+      }
+    },
+    "app:4843140": {
+      "title": "YOLKA: 90s New Year Simulator",
+      "days": {
+        "2026-12-08": {
+          "cny": 15.2,
+          "usd": null
+        }
+      }
+    },
+    "app:5020100": {
+      "title": "Tiny Industry",
+      "days": {
+        "2026-12-08": {
+          "cny": 18.75,
+          "usd": null
+        }
+      }
+    },
+    "app:4225760": {
+      "title": "FotFoot",
+      "days": {
+        "2026-12-08": {
+          "cny": 15.2,
+          "usd": null
+        }
+      }
+    },
+    "app:5058790": {
+      "title": "Circuit Brakers",
+      "days": {
+        "2026-12-08": {
+          "cny": 48.45,
+          "usd": null
+        }
+      }
+    },
+    "app:5265640": {
+      "title": "Click or Wait",
+      "days": {
+        "2026-12-08": {
+          "cny": 10.4,
+          "usd": null
+        }
+      }
+    },
+    "app:2716830": {
+      "title": "勿惧弦外",
+      "days": {
+        "2026-12-08": {
+          "cny": 69.6,
+          "usd": null
+        }
+      }
+    },
+    "app:3895090": {
+      "title": "Evil Doll 2",
+      "days": {
+        "2026-12-08": {
+          "cny": 15.3,
+          "usd": null
+        }
+      }
+    },
+    "app:5418630": {
+      "title": "BOO & BONES: Bring the Village Back to Life",
+      "days": {
+        "2026-12-08": {
+          "cny": 23.4,
+          "usd": null
+        }
+      }
+    },
+    "app:4781470": {
+      "title": "Take Care of Her Frog",
+      "days": {
+        "2026-12-08": {
+          "cny": 10.4,
+          "usd": null
+        }
+      }
+    },
+    "app:4704810": {
+      "title": "Junebug",
+      "days": {
+        "2026-12-08": {
+          "cny": 48.6,
+          "usd": null
+        }
+      }
+    },
+    "app:3422660": {
+      "title": "FlowerBots",
+      "days": {
+        "2026-12-08": {
+          "cny": 17.6,
+          "usd": null
+        }
+      }
+    },
+    "app:5150210": {
+      "title": "Pet Pet Pet: Tidy Up!",
+      "days": {
+        "2026-12-08": {
+          "cny": 19.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5300870": {
+      "title": "CATLINES",
+      "days": {
+        "2026-12-08": {
+          "cny": 15.2,
+          "usd": null
+        }
+      }
+    },
+    "app:3084700": {
+      "title": "Whispers Of The Shadow",
+      "days": {
+        "2026-12-08": {
+          "cny": 33.6,
+          "usd": null
+        }
+      }
+    },
+    "app:3820000": {
+      "title": "BOT.VINNIK Chess Masters Academy",
+      "days": {
+        "2026-12-08": {
+          "cny": 35.1,
+          "usd": null
+        }
+      }
+    },
+    "app:4010050": {
+      "title": "Rule of Iron: Dark Age",
+      "days": {
+        "2026-12-08": {
+          "cny": 100.3,
+          "usd": null
+        }
+      }
+    },
+    "app:1804270": {
+      "title": "飞剑快艇-标准版",
+      "days": {
+        "2026-12-08": {
+          "cny": 11.4,
           "usd": null
         }
       }
