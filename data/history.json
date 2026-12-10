@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T02:24:42.394Z",
+  "updated": "2026-12-10T19:14:26.849Z",
   "series": {
     "app:40700": {
       "title": "机械迷城-标准版",
@@ -4944,11 +4944,15 @@
       }
     },
     "app:1608230": {
-      "title": "Planet of Lana",
+      "title": "拉娜的星球-标准版",
       "days": {
         "2026-11-16": {
           "cny": null,
           "usd": 2.99
+        },
+        "2026-12-10": {
+          "cny": 5.9,
+          "usd": null
         }
       }
     },
@@ -16023,6 +16027,10 @@
         "2026-11-30": {
           "cny": 26.8,
           "usd": null
+        },
+        "2026-12-10": {
+          "cny": 26.8,
+          "usd": null
         }
       }
     },
@@ -16450,6 +16458,10 @@
           "usd": null
         },
         "2026-11-30": {
+          "cny": 26.8,
+          "usd": null
+        },
+        "2026-12-10": {
           "cny": 26.8,
           "usd": null
         }
@@ -17400,6 +17412,10 @@
           "usd": null
         },
         "2026-11-30": {
+          "cny": 29.8,
+          "usd": null
+        },
+        "2026-12-10": {
           "cny": 29.8,
           "usd": null
         }
@@ -19720,7 +19736,7 @@
       }
     },
     "app:755500": {
-      "title": "海贼王：寻秘世界-标准版",
+      "title": "海贼王：寻秘世界-豪华版",
       "days": {
         "2026-11-16": {
           "cny": 26.8,
@@ -19779,6 +19795,10 @@
           "usd": null
         },
         "2026-11-30": {
+          "cny": 26.8,
+          "usd": null
+        },
+        "2026-12-10": {
           "cny": 26.8,
           "usd": null
         }
@@ -20565,6 +20585,10 @@
         "2026-11-30": {
           "cny": 26.8,
           "usd": null
+        },
+        "2026-12-10": {
+          "cny": 26.8,
+          "usd": null
         }
       }
     },
@@ -21172,6 +21196,10 @@
         "2026-11-30": {
           "cny": 26.8,
           "usd": null
+        },
+        "2026-12-10": {
+          "cny": 26.8,
+          "usd": null
         }
       }
     },
@@ -21235,6 +21263,10 @@
           "usd": null
         },
         "2026-11-30": {
+          "cny": 26.8,
+          "usd": null
+        },
+        "2026-12-10": {
           "cny": 26.8,
           "usd": null
         }
@@ -25791,6 +25823,10 @@
         "2026-12-08": {
           "cny": 3.5,
           "usd": null
+        },
+        "2026-12-10": {
+          "cny": 3.5,
+          "usd": null
         }
       }
     },
@@ -26741,6 +26777,10 @@
         },
         "2026-11-30": {
           "cny": 14.7,
+          "usd": null
+        },
+        "2026-12-10": {
+          "cny": 19.24,
           "usd": null
         }
       }
@@ -42537,7 +42577,7 @@
       }
     },
     "app:45760": {
-      "title": "终极街头霸王4：街机版 - 标准版",
+      "title": "终极街头霸王4：街机版 - 标准版(自动激活)",
       "days": {
         "2026-11-21": {
           "cny": 19.24,
@@ -42580,6 +42620,10 @@
           "usd": null
         },
         "2026-12-04": {
+          "cny": 19.24,
+          "usd": null
+        },
+        "2026-12-10": {
           "cny": 19.24,
           "usd": null
         }
@@ -50455,6 +50499,10 @@
         "2026-12-07": {
           "cny": 164.5,
           "usd": null
+        },
+        "2026-12-10": {
+          "cny": 164.5,
+          "usd": null
         }
       }
     },
@@ -57309,6 +57357,10 @@
         "2026-12-08": {
           "cny": 11.4,
           "usd": null
+        },
+        "2026-12-10": {
+          "cny": 7.6,
+          "usd": null
         }
       }
     },
@@ -57926,6 +57978,312 @@
       "days": {
         "2026-12-10": {
           "cny": 19.8,
+          "usd": null
+        }
+      }
+    },
+    "app:333600": {
+      "title": "NEKOPARA Vol. 1",
+      "days": {
+        "2026-12-10": {
+          "cny": 10,
+          "usd": null
+        }
+      }
+    },
+    "app:3797790": {
+      "title": "地渊珠宝匠",
+      "days": {
+        "2026-12-10": {
+          "cny": 34,
+          "usd": null
+        }
+      }
+    },
+    "app:4001660": {
+      "title": "Undying Knights",
+      "days": {
+        "2026-12-10": {
+          "cny": 25.6,
+          "usd": null
+        }
+      }
+    },
+    "t:深空当铺可能是偷的x地渊珠宝匠": {
+      "title": "深空当铺：可能是偷的 x 地渊珠宝匠",
+      "days": {
+        "2026-12-10": {
+          "cny": 93.06,
+          "usd": null
+        }
+      }
+    },
+    "app:5579400": {
+      "title": "Galaxization",
+      "days": {
+        "2026-12-10": {
+          "cny": 25.2,
+          "usd": null
+        }
+      }
+    },
+    "app:4212790": {
+      "title": "DIEATHLON: 死亡赛",
+      "days": {
+        "2026-12-10": {
+          "cny": 26.4,
+          "usd": null
+        }
+      }
+    },
+    "app:4738100": {
+      "title": "10 Million Pixels",
+      "days": {
+        "2026-12-10": {
+          "cny": 21,
+          "usd": null
+        }
+      }
+    },
+    "app:3164960": {
+      "title": "深矿防线",
+      "days": {
+        "2026-12-10": {
+          "cny": 15,
+          "usd": null
+        }
+      }
+    },
+    "app:4653530": {
+      "title": "Red Rising",
+      "days": {
+        "2026-12-10": {
+          "cny": 63,
+          "usd": null
+        }
+      }
+    },
+    "app:5579170": {
+      "title": "Starfuse",
+      "days": {
+        "2026-12-10": {
+          "cny": 16.15,
+          "usd": null
+        }
+      }
+    },
+    "app:2453660": {
+      "title": "Hoop Land",
+      "days": {
+        "2026-12-10": {
+          "cny": 52.2,
+          "usd": null
+        }
+      }
+    },
+    "app:5507200": {
+      "title": "Breeder Protocol",
+      "days": {
+        "2026-12-10": {
+          "cny": 45.9,
+          "usd": null
+        }
+      }
+    },
+    "app:5364070": {
+      "title": "Hell Control",
+      "days": {
+        "2026-12-10": {
+          "cny": 21.25,
+          "usd": null
+        }
+      }
+    },
+    "app:5390180": {
+      "title": "Gemheart Valley",
+      "days": {
+        "2026-12-10": {
+          "cny": 56,
+          "usd": null
+        }
+      }
+    },
+    "app:4766910": {
+      "title": "Project Angels 2 - Visual Novel",
+      "days": {
+        "2026-12-10": {
+          "cny": 37.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5545220": {
+      "title": "Deep Beep",
+      "days": {
+        "2026-12-10": {
+          "cny": 21.25,
+          "usd": null
+        }
+      }
+    },
+    "app:5626580": {
+      "title": "Delivery Claus: Santa Saves Christmas",
+      "days": {
+        "2026-12-10": {
+          "cny": 17.6,
+          "usd": null
+        }
+      }
+    },
+    "app:5632310": {
+      "title": "Wintermarkt",
+      "days": {
+        "2026-12-10": {
+          "cny": 11.7,
+          "usd": null
+        }
+      }
+    },
+    "app:3122680": {
+      "title": "活玩具之夜",
+      "days": {
+        "2026-12-10": {
+          "cny": 17.22,
+          "usd": null
+        }
+      }
+    },
+    "app:5623950": {
+      "title": "Star Archive: Tidying Up Is a Kind of Magic",
+      "days": {
+        "2026-12-10": {
+          "cny": 17.1,
+          "usd": null
+        }
+      }
+    },
+    "app:5458740": {
+      "title": "DataCenter Tycoon",
+      "days": {
+        "2026-12-10": {
+          "cny": 23.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5258490": {
+      "title": "An Eggcellent Sorting Game",
+      "days": {
+        "2026-12-10": {
+          "cny": 19.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5355460": {
+      "title": "That Damn Grass",
+      "days": {
+        "2026-12-10": {
+          "cny": 15.2,
+          "usd": null
+        }
+      }
+    },
+    "app:4810790": {
+      "title": "BuildPort Xumia",
+      "days": {
+        "2026-12-10": {
+          "cny": 25.2,
+          "usd": null
+        }
+      }
+    },
+    "app:4704420": {
+      "title": "runz",
+      "days": {
+        "2026-12-10": {
+          "cny": 31.5,
+          "usd": null
+        }
+      }
+    },
+    "app:5578770": {
+      "title": "MOONWRIGHT",
+      "days": {
+        "2026-12-10": {
+          "cny": 43.2,
+          "usd": null
+        }
+      }
+    },
+    "app:4352900": {
+      "title": "Tiny Fortress",
+      "days": {
+        "2026-12-10": {
+          "cny": 23.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5475400": {
+      "title": "UPG Cubed",
+      "days": {
+        "2026-12-10": {
+          "cny": 16.5,
+          "usd": null
+        }
+      }
+    },
+    "app:2914000": {
+      "title": "Jumplife",
+      "days": {
+        "2026-12-10": {
+          "cny": 9,
+          "usd": null
+        }
+      }
+    },
+    "app:4745460": {
+      "title": "Block Dash",
+      "days": {
+        "2026-12-10": {
+          "cny": 11.05,
+          "usd": null
+        }
+      }
+    },
+    "app:4834260": {
+      "title": "Neuronz",
+      "days": {
+        "2026-12-10": {
+          "cny": 22.5,
+          "usd": null
+        }
+      }
+    },
+    "app:1315610": {
+      "title": "疯狂之源-标准版",
+      "days": {
+        "2026-12-10": {
+          "cny": 7,
+          "usd": null
+        }
+      }
+    },
+    "app:1823930": {
+      "title": "海浪物语-标准版",
+      "days": {
+        "2026-12-10": {
+          "cny": 10.8,
+          "usd": null
+        }
+      }
+    },
+    "app:1550270": {
+      "title": "Togges-标准版",
+      "days": {
+        "2026-12-10": {
+          "cny": 7,
           "usd": null
         }
       }
