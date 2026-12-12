@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T05:07:04.918Z",
+  "updated": "2026-12-12T23:41:37.183Z",
   "series": {
     "app:40700": {
       "title": "机械迷城-标准版",
@@ -17458,6 +17458,10 @@
         "2026-12-01": {
           "cny": 15,
           "usd": null
+        },
+        "2026-12-12": {
+          "cny": 17.5,
+          "usd": null
         }
       }
     },
@@ -18672,7 +18676,7 @@
       }
     },
     "app:1245480": {
-      "title": "奇异贤伴 爱达之歌-标准版",
+      "title": "奇异贤伴 爱达之歌-豪华版-含预购奖励(自动激活)",
       "days": {
         "2026-11-16": {
           "cny": 19.8,
@@ -20995,7 +20999,7 @@
       }
     },
     "app:1186040": {
-      "title": "百战天虫：大混战-标准版",
+      "title": "百战天虫：大混战-豪华版",
       "days": {
         "2026-11-16": {
           "cny": 6.2,
@@ -21010,6 +21014,10 @@
           "usd": null
         },
         "2026-12-01": {
+          "cny": 6.2,
+          "usd": null
+        },
+        "2026-12-12": {
           "cny": 6.2,
           "usd": null
         }
@@ -23097,7 +23105,7 @@
       }
     },
     "app:698670": {
-      "title": "蔑视-标准版(自动激活)",
+      "title": "蔑视-标准版",
       "days": {
         "2026-11-16": {
           "cny": 13.9,
@@ -27625,7 +27633,7 @@
       }
     },
     "app:249650": {
-      "title": "黑色守卫-豪华版",
+      "title": "黑色守卫-标准版",
       "days": {
         "2026-11-16": {
           "cny": 5.9,
@@ -30452,6 +30460,10 @@
       "days": {
         "2026-11-16": {
           "cny": 1,
+          "usd": null
+        },
+        "2026-12-12": {
+          "cny": 49.5,
           "usd": null
         }
       }
@@ -61678,6 +61690,213 @@
       "days": {
         "2026-12-12": {
           "cny": 54.9,
+          "usd": null
+        }
+      }
+    },
+    "app:380520": {
+      "title": "Worms Franchise Advertising App",
+      "days": {
+        "2026-12-12": {
+          "cny": 23.6,
+          "usd": null
+        }
+      }
+    },
+    "app:5589670": {
+      "title": "Stuck On Me",
+      "days": {
+        "2026-12-12": {
+          "cny": 15.2,
+          "usd": null
+        }
+      }
+    },
+    "t:bigwalkandpeak": {
+      "title": "Big Walk and PEAK\t",
+      "days": {
+        "2026-12-12": {
+          "cny": 82.35,
+          "usd": null
+        }
+      }
+    },
+    "app:4340180": {
+      "title": "Ash of the Covenant",
+      "days": {
+        "2026-12-12": {
+          "cny": 56,
+          "usd": null
+        }
+      }
+    },
+    "app:4745710": {
+      "title": "Pawns Revenge",
+      "days": {
+        "2026-12-12": {
+          "cny": 15.3,
+          "usd": null
+        }
+      }
+    },
+    "app:5493110": {
+      "title": "PewPew Live 2",
+      "days": {
+        "2026-12-12": {
+          "cny": 16.25,
+          "usd": null
+        }
+      }
+    },
+    "app:5046220": {
+      "title": "Forgotten Possessions",
+      "days": {
+        "2026-12-12": {
+          "cny": 26.35,
+          "usd": null
+        }
+      }
+    },
+    "app:4294030": {
+      "title": "Tavernia",
+      "days": {
+        "2026-12-12": {
+          "cny": 17.5,
+          "usd": null
+        }
+      }
+    },
+    "app:4602760": {
+      "title": "Anomaly Planet",
+      "days": {
+        "2026-12-12": {
+          "cny": 18.26,
+          "usd": null
+        }
+      }
+    },
+    "app:5054480": {
+      "title": "The Last Lunch",
+      "days": {
+        "2026-12-12": {
+          "cny": 29.75,
+          "usd": null
+        }
+      }
+    },
+    "app:5026520": {
+      "title": "POLIS",
+      "days": {
+        "2026-12-12": {
+          "cny": 53.55,
+          "usd": null
+        }
+      }
+    },
+    "app:5648870": {
+      "title": "HOLE.",
+      "days": {
+        "2026-12-12": {
+          "cny": 3,
+          "usd": null
+        }
+      }
+    },
+    "app:5456880": {
+      "title": "One Million Shots",
+      "days": {
+        "2026-12-12": {
+          "cny": 13.3,
+          "usd": null
+        }
+      }
+    },
+    "app:3928950": {
+      "title": "Duckload",
+      "days": {
+        "2026-12-12": {
+          "cny": 17.6,
+          "usd": null
+        }
+      }
+    },
+    "app:5258170": {
+      "title": "Cinephile: Tidy Up The Movie Store",
+      "days": {
+        "2026-12-12": {
+          "cny": 18.7,
+          "usd": null
+        }
+      }
+    },
+    "app:4157840": {
+      "title": "Chuzzle 2",
+      "days": {
+        "2026-12-12": {
+          "cny": 35.1,
+          "usd": null
+        }
+      }
+    },
+    "app:5312030": {
+      "title": "灯泡管理员: 整理这个夜晚",
+      "days": {
+        "2026-12-12": {
+          "cny": 23.2,
+          "usd": null
+        }
+      }
+    },
+    "app:2971390": {
+      "title": "Roll Five",
+      "days": {
+        "2026-12-12": {
+          "cny": 27.6,
+          "usd": null
+        }
+      }
+    },
+    "app:5646890": {
+      "title": "Desert Wheel: Last Stop",
+      "days": {
+        "2026-12-12": {
+          "cny": 16.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5216540": {
+      "title": "Esports  Career Simulator 2027",
+      "days": {
+        "2026-12-12": {
+          "cny": 31.5,
+          "usd": null
+        }
+      }
+    },
+    "app:5214300": {
+      "title": "Gaslamp Cases 11: The Haunting of Fogley Manor",
+      "days": {
+        "2026-12-12": {
+          "cny": 24.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5427600": {
+      "title": "天平游戏2 Inner Scales 2",
+      "days": {
+        "2026-12-12": {
+          "cny": 19,
+          "usd": null
+        }
+      }
+    },
+    "app:5513630": {
+      "title": "Desktop Terrarium",
+      "days": {
+        "2026-12-12": {
+          "cny": 9,
           "usd": null
         }
       }
