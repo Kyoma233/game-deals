@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T15:33:43.283Z",
+  "updated": "2026-12-22T21:14:29.289Z",
   "series": {
     "app:40700": {
       "title": "机械迷城-标准版",
@@ -2967,7 +2967,7 @@
       }
     },
     "app:1681430": {
-      "title": "机械战警：暴戾都市-Alex Murphy版(自动激活)",
+      "title": "机械战警：暴戾都市-标准版(自动激活)",
       "days": {
         "2026-11-16": {
           "cny": 13.6,
@@ -7372,7 +7372,7 @@
       }
     },
     "app:366910": {
-      "title": "漫长回家之旅-标准版(自动激活)",
+      "title": "漫长回家之旅-标准版",
       "days": {
         "2026-11-16": {
           "cny": 5.9,
@@ -12280,7 +12280,7 @@
       }
     },
     "app:412020": {
-      "title": "地铁：离乡-黄金版",
+      "title": "地铁：离乡-标准版",
       "days": {
         "2026-11-16": {
           "cny": null,
@@ -25140,7 +25140,7 @@
       }
     },
     "app:371520": {
-      "title": "赏金列车-标准版(自动激活)",
+      "title": "赏金列车-Trainium版(自动激活)",
       "days": {
         "2026-11-16": {
           "cny": 5.9,
@@ -50132,6 +50132,10 @@
         "2026-12-21": {
           "cny": 170,
           "usd": null
+        },
+        "2026-12-22": {
+          "cny": 170,
+          "usd": null
         }
       }
     },
@@ -50475,7 +50479,7 @@
       }
     },
     "app:2208920": {
-      "title": "刺客信条：英灵殿-标准版(Uplay平台)",
+      "title": "刺客信条：英灵殿-诸神黄昏版(Uplay平台)",
       "days": {
         "2026-11-18": {
           "cny": 24.8,
@@ -58964,6 +58968,10 @@
           "usd": null
         },
         "2026-12-18": {
+          "cny": 208.6,
+          "usd": null
+        },
+        "2026-12-22": {
           "cny": 208.6,
           "usd": null
         }
@@ -73543,7 +73551,7 @@
       }
     },
     "app:2644360": {
-      "title": "国王之墓-标准版(自动激活)",
+      "title": "国王之墓-标准版",
       "days": {
         "2026-12-09": {
           "cny": 4.2,
@@ -82413,6 +82421,204 @@
       "days": {
         "2026-12-22": {
           "cny": 10.4,
+          "usd": null
+        }
+      }
+    },
+    "app:4425200": {
+      "title": "WattWorks",
+      "days": {
+        "2026-12-22": {
+          "cny": 15.87,
+          "usd": null
+        }
+      }
+    },
+    "app:5555420": {
+      "title": "Sled Rush",
+      "days": {
+        "2026-12-22": {
+          "cny": 7.58,
+          "usd": null
+        }
+      }
+    },
+    "app:5589680": {
+      "title": "North Pole Returns",
+      "days": {
+        "2026-12-22": {
+          "cny": 18.7,
+          "usd": null
+        }
+      }
+    },
+    "app:5642770": {
+      "title": "Casino Magnate Clicker",
+      "days": {
+        "2026-12-22": {
+          "cny": 17.1,
+          "usd": null
+        }
+      }
+    },
+    "app:3655270": {
+      "title": "Wildseed",
+      "days": {
+        "2026-12-22": {
+          "cny": 17.1,
+          "usd": null
+        }
+      }
+    },
+    "app:5606780": {
+      "title": "Hippos Hate Lava: Moon Rescue",
+      "days": {
+        "2026-12-22": {
+          "cny": 21,
+          "usd": null
+        }
+      }
+    },
+    "app:5670970": {
+      "title": "Santa Ate My Friends: Christmas Together",
+      "days": {
+        "2026-12-22": {
+          "cny": 13.3,
+          "usd": null
+        }
+      }
+    },
+    "app:3880050": {
+      "title": "Amanita",
+      "days": {
+        "2026-12-22": {
+          "cny": 21,
+          "usd": null
+        }
+      }
+    },
+    "app:5262380": {
+      "title": "Desperado Chess",
+      "days": {
+        "2026-12-22": {
+          "cny": 20.46,
+          "usd": null
+        }
+      }
+    },
+    "app:720830": {
+      "title": "Subtransit Drive",
+      "days": {
+        "2026-12-22": {
+          "cny": 98.1,
+          "usd": null
+        }
+      }
+    },
+    "app:5780980": {
+      "title": "Draft Day Sports: College Basketball 27",
+      "days": {
+        "2026-12-22": {
+          "cny": 124.2,
+          "usd": null
+        }
+      }
+    },
+    "app:1412860": {
+      "title": "Elementality",
+      "days": {
+        "2026-12-22": {
+          "cny": 6,
+          "usd": null
+        }
+      }
+    },
+    "app:4895030": {
+      "title": "Backrooms Clicker",
+      "days": {
+        "2026-12-22": {
+          "cny": 10.5,
+          "usd": null
+        }
+      }
+    },
+    "app:2179180": {
+      "title": "Hex Party",
+      "days": {
+        "2026-12-22": {
+          "cny": 34.65,
+          "usd": null
+        }
+      }
+    },
+    "app:4960680": {
+      "title": "梦境音律",
+      "days": {
+        "2026-12-22": {
+          "cny": 35.1,
+          "usd": null
+        }
+      }
+    },
+    "app:5541350": {
+      "title": "From Cave to Shelf",
+      "days": {
+        "2026-12-22": {
+          "cny": 18.24,
+          "usd": null
+        }
+      }
+    },
+    "app:5657400": {
+      "title": "TRACK RECORD: Music Career Tycoon",
+      "days": {
+        "2026-12-22": {
+          "cny": 33.6,
+          "usd": null
+        }
+      }
+    },
+    "app:5173990": {
+      "title": "NÖBET",
+      "days": {
+        "2026-12-22": {
+          "cny": 22.5,
+          "usd": null
+        }
+      }
+    },
+    "app:5645850": {
+      "title": "Zodiaks",
+      "days": {
+        "2026-12-22": {
+          "cny": 15.2,
+          "usd": null
+        }
+      }
+    },
+    "app:5537000": {
+      "title": "Blob Buddies",
+      "days": {
+        "2026-12-22": {
+          "cny": 16.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5484370": {
+      "title": "Catnip Wars 2: Empires",
+      "days": {
+        "2026-12-22": {
+          "cny": 42,
+          "usd": null
+        }
+      }
+    },
+    "app:5679980": {
+      "title": "深夜车行",
+      "days": {
+        "2026-12-22": {
+          "cny": 12,
           "usd": null
         }
       }
