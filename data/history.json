@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T15:30:13.875Z",
+  "updated": "2026-12-23T21:04:15.656Z",
   "series": {
     "app:40700": {
       "title": "机械迷城-标准版",
@@ -2754,7 +2754,7 @@
       }
     },
     "app:597180": {
-      "title": "旧世界 Old World-标准版(自动激活)",
+      "title": "旧世界 Old World-标准版",
       "days": {
         "2026-11-16": {
           "cny": 2.9,
@@ -7536,7 +7536,7 @@
       }
     },
     "app:366910": {
-      "title": "漫长回家之旅-标准版(自动激活)",
+      "title": "漫长回家之旅-标准版",
       "days": {
         "2026-11-16": {
           "cny": 5.9,
@@ -12564,7 +12564,7 @@
       }
     },
     "app:412020": {
-      "title": "地铁：离乡-标准版",
+      "title": "地铁：离乡-黄金版",
       "days": {
         "2026-11-16": {
           "cny": null,
@@ -51084,6 +51084,10 @@
         "2026-12-22": {
           "cny": 170,
           "usd": null
+        },
+        "2026-12-23": {
+          "cny": 162,
+          "usd": null
         }
       }
     },
@@ -60004,6 +60008,10 @@
           "usd": null
         },
         "2026-12-22": {
+          "cny": 208.6,
+          "usd": null
+        },
+        "2026-12-23": {
           "cny": 208.6,
           "usd": null
         }
@@ -74755,7 +74763,7 @@
       }
     },
     "app:2644360": {
-      "title": "国王之墓-标准版",
+      "title": "国王之墓-标准版(自动激活)",
       "days": {
         "2026-12-09": {
           "cny": 4.2,
@@ -84397,6 +84405,204 @@
       "days": {
         "2026-12-23": {
           "cny": 16.8,
+          "usd": null
+        }
+      }
+    },
+    "app:4998980": {
+      "title": "Stellar Orbit",
+      "days": {
+        "2026-12-23": {
+          "cny": 28,
+          "usd": null
+        }
+      }
+    },
+    "app:5695310": {
+      "title": "Mugkeeper: Tidy Up the Grand Mug Hall!",
+      "days": {
+        "2026-12-23": {
+          "cny": 11.05,
+          "usd": null
+        }
+      }
+    },
+    "app:5490130": {
+      "title": "Amezida",
+      "days": {
+        "2026-12-23": {
+          "cny": 31.94,
+          "usd": null
+        }
+      }
+    },
+    "app:5174850": {
+      "title": "Relocate Motorhomes Simulator",
+      "days": {
+        "2026-12-23": {
+          "cny": 69.6,
+          "usd": null
+        }
+      }
+    },
+    "app:5518400": {
+      "title": "A Game About Digging For Worms",
+      "days": {
+        "2026-12-23": {
+          "cny": 22.5,
+          "usd": null
+        }
+      }
+    },
+    "app:3888480": {
+      "title": "Little Re-collector",
+      "days": {
+        "2026-12-23": {
+          "cny": 49.3,
+          "usd": null
+        }
+      }
+    },
+    "app:5605790": {
+      "title": "I, TANK",
+      "days": {
+        "2026-12-23": {
+          "cny": 6.52,
+          "usd": null
+        }
+      }
+    },
+    "app:5420820": {
+      "title": "Manga Shop: Tidy Up!",
+      "days": {
+        "2026-12-23": {
+          "cny": 16.5,
+          "usd": null
+        }
+      }
+    },
+    "app:4438840": {
+      "title": "Upadillo",
+      "days": {
+        "2026-12-23": {
+          "cny": 20,
+          "usd": null
+        }
+      }
+    },
+    "app:5300330": {
+      "title": "Drift Riot",
+      "days": {
+        "2026-12-23": {
+          "cny": 36.18,
+          "usd": null
+        }
+      }
+    },
+    "app:5773980": {
+      "title": "KAVRO",
+      "days": {
+        "2026-12-23": {
+          "cny": 13.5,
+          "usd": null
+        }
+      }
+    },
+    "app:5504880": {
+      "title": "PenguinIsland",
+      "days": {
+        "2026-12-23": {
+          "cny": 8.5,
+          "usd": null
+        }
+      }
+    },
+    "app:5623270": {
+      "title": "The Last Core: PANOPTICON",
+      "days": {
+        "2026-12-23": {
+          "cny": 12.75,
+          "usd": null
+        }
+      }
+    },
+    "app:2144220": {
+      "title": "ダンジョンアーティファクト",
+      "days": {
+        "2026-12-23": {
+          "cny": 33.6,
+          "usd": null
+        }
+      }
+    },
+    "app:5541860": {
+      "title": "Driftage",
+      "days": {
+        "2026-12-23": {
+          "cny": 11.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5026310": {
+      "title": "OVERSWARM",
+      "days": {
+        "2026-12-23": {
+          "cny": 31.5,
+          "usd": null
+        }
+      }
+    },
+    "app:5626680": {
+      "title": "Go to Bed!",
+      "days": {
+        "2026-12-23": {
+          "cny": 21.25,
+          "usd": null
+        }
+      }
+    },
+    "app:5573730": {
+      "title": "AeroStudio 3D",
+      "days": {
+        "2026-12-23": {
+          "cny": 6,
+          "usd": null
+        }
+      }
+    },
+    "app:5573710": {
+      "title": "Mass3D",
+      "days": {
+        "2026-12-23": {
+          "cny": 6,
+          "usd": null
+        }
+      }
+    },
+    "app:5463680": {
+      "title": "修仙道",
+      "days": {
+        "2026-12-23": {
+          "cny": 33.6,
+          "usd": null
+        }
+      }
+    },
+    "app:4430400": {
+      "title": "Little Backpack",
+      "days": {
+        "2026-12-23": {
+          "cny": 11.7,
+          "usd": null
+        }
+      }
+    },
+    "app:1828470": {
+      "title": "Lost In Socks",
+      "days": {
+        "2026-12-23": {
+          "cny": 21.25,
           "usd": null
         }
       }
