@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T04:53:48.004Z",
+  "updated": "2026-12-24T15:25:58.409Z",
   "series": {
     "app:40700": {
       "title": "机械迷城-标准版",
@@ -3796,7 +3796,7 @@
       }
     },
     "app:1385100": {
-      "title": "孤山难越-标准版(自动激活)",
+      "title": "孤山难越-标准版",
       "days": {
         "2026-11-16": {
           "cny": 9.9,
@@ -9624,6 +9624,10 @@
           "usd": null
         },
         "2026-12-23": {
+          "cny": 5.8,
+          "usd": null
+        },
+        "2026-12-24": {
           "cny": 5.8,
           "usd": null
         }
@@ -26456,7 +26460,7 @@
       }
     },
     "app:371520": {
-      "title": "赏金列车-Trainium版(自动激活)",
+      "title": "赏金列车-标准版(自动激活)",
       "days": {
         "2026-11-16": {
           "cny": 5.9,
@@ -27579,7 +27583,7 @@
       }
     },
     "app:268540": {
-      "title": "风语世界-特别版(自动激活)",
+      "title": "风语世界-特别版",
       "days": {
         "2026-11-16": {
           "cny": 9,
@@ -77105,6 +77109,10 @@
         "2026-12-23": {
           "cny": 58.5,
           "usd": null
+        },
+        "2026-12-24": {
+          "cny": 58.5,
+          "usd": null
         }
       }
     },
@@ -77743,6 +77751,10 @@
           "usd": null
         },
         "2026-12-23": {
+          "cny": 15.2,
+          "usd": null
+        },
+        "2026-12-24": {
           "cny": 15.2,
           "usd": null
         }
@@ -86134,6 +86146,195 @@
       "days": {
         "2026-12-24": {
           "cny": 34,
+          "usd": null
+        }
+      }
+    },
+    "app:5676970": {
+      "title": "Kakushigami | 隠し神",
+      "days": {
+        "2026-12-24": {
+          "cny": 12.75,
+          "usd": null
+        }
+      }
+    },
+    "app:5064830": {
+      "title": "One More Volley",
+      "days": {
+        "2026-12-24": {
+          "cny": 17.1,
+          "usd": null
+        }
+      }
+    },
+    "app:5672650": {
+      "title": "Summit's Wrong",
+      "days": {
+        "2026-12-24": {
+          "cny": 21.45,
+          "usd": null
+        }
+      }
+    },
+    "app:5681530": {
+      "title": "Title 18",
+      "days": {
+        "2026-12-24": {
+          "cny": 44.22,
+          "usd": null
+        }
+      }
+    },
+    "app:5717110": {
+      "title": "DELO №17",
+      "days": {
+        "2026-12-24": {
+          "cny": 23.8,
+          "usd": null
+        }
+      }
+    },
+    "app:5675690": {
+      "title": "Solarflare - Decks of Destiny",
+      "days": {
+        "2026-12-24": {
+          "cny": 45.9,
+          "usd": null
+        }
+      }
+    },
+    "app:2607340": {
+      "title": "VPet - Travel Pet",
+      "days": {
+        "2026-12-24": {
+          "cny": 22.1,
+          "usd": null
+        }
+      }
+    },
+    "app:5733720": {
+      "title": "移山模拟器",
+      "days": {
+        "2026-12-24": {
+          "cny": 12,
+          "usd": null
+        }
+      }
+    },
+    "app:5770790": {
+      "title": "Drain The Pool!",
+      "days": {
+        "2026-12-24": {
+          "cny": 11.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5736650": {
+      "title": "焚舟",
+      "days": {
+        "2026-12-24": {
+          "cny": 22.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5521270": {
+      "title": "LingoCrew",
+      "days": {
+        "2026-12-24": {
+          "cny": 46.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5503170": {
+      "title": "地牢定式",
+      "days": {
+        "2026-12-24": {
+          "cny": 31.5,
+          "usd": null
+        }
+      }
+    },
+    "app:5539230": {
+      "title": "Wishing Well",
+      "days": {
+        "2026-12-24": {
+          "cny": 22.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5509360": {
+      "title": "BTR Eclipse",
+      "days": {
+        "2026-12-24": {
+          "cny": 20,
+          "usd": null
+        }
+      }
+    },
+    "app:5745410": {
+      "title": "围棋模拟器",
+      "days": {
+        "2026-12-24": {
+          "cny": 14.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5484670": {
+      "title": "大海捞针",
+      "days": {
+        "2026-12-24": {
+          "cny": 20,
+          "usd": null
+        }
+      }
+    },
+    "app:3357660": {
+      "title": "Christmas Bazaar - Manager Simulator",
+      "days": {
+        "2026-12-24": {
+          "cny": 21,
+          "usd": null
+        }
+      }
+    },
+    "app:5796870": {
+      "title": "KALPA: Cosmic Symphony - WACCA Reverse Pack",
+      "days": {
+        "2026-12-24": {
+          "cny": 48.6,
+          "usd": null
+        }
+      }
+    },
+    "app:3676550": {
+      "title": "Isles of Rain",
+      "days": {
+        "2026-12-24": {
+          "cny": 18.35,
+          "usd": null
+        }
+      }
+    },
+    "app:4036510": {
+      "title": "EGGREGIOUS",
+      "days": {
+        "2026-12-24": {
+          "cny": 11.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5696360": {
+      "title": "ROLLKEEPER",
+      "days": {
+        "2026-12-24": {
+          "cny": 17.6,
           "usd": null
         }
       }
