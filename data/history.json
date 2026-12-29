@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T12:00:04.489Z",
+  "updated": "2026-12-29T19:51:35.174Z",
   "series": {
     "app:40700": {
       "title": "机械迷城-标准版",
@@ -25498,7 +25498,7 @@
       }
     },
     "app:1057750": {
-      "title": "瑞秋•福斯特自杀之谜-标准版(自动激活)",
+      "title": "瑞秋•福斯特自杀之谜-标准版",
       "days": {
         "2026-11-16": {
           "cny": 8,
@@ -27552,6 +27552,10 @@
           "usd": null
         },
         "2026-12-28": {
+          "cny": 9.2,
+          "usd": null
+        },
+        "2026-12-29": {
           "cny": 9.2,
           "usd": null
         }
@@ -33179,7 +33183,7 @@
       }
     },
     "app:1186040": {
-      "title": "百战天虫：大混战-标准版",
+      "title": "百战天虫：大混战-豪华版",
       "days": {
         "2026-11-16": {
           "cny": 6.2,
@@ -35300,7 +35304,7 @@
       }
     },
     "app:991560": {
-      "title": "一拳超人：无名英雄-标准版",
+      "title": "一拳超人：无名英雄-标准版(自动激活)",
       "days": {
         "2026-11-16": {
           "cny": 26.8,
@@ -56930,6 +56934,10 @@
           "usd": null
         },
         "2026-12-28": {
+          "cny": 162,
+          "usd": null
+        },
+        "2026-12-29": {
           "cny": 162,
           "usd": null
         }
@@ -82091,7 +82099,7 @@
       }
     },
     "app:2644360": {
-      "title": "国王之墓-标准版",
+      "title": "国王之墓-标准版(自动激活)",
       "days": {
         "2026-12-09": {
           "cny": 4.2,
@@ -95439,6 +95447,195 @@
       "days": {
         "2026-12-29": {
           "cny": 28,
+          "usd": null
+        }
+      }
+    },
+    "app:1172620": {
+      "title": "Sea of Thieves: 2026 Edition",
+      "days": {
+        "2026-12-29": {
+          "cny": 34.5,
+          "usd": null
+        }
+      }
+    },
+    "app:5436960": {
+      "title": "K.O.T.L.O.V.K.A.: Rayon of Oblivion",
+      "days": {
+        "2026-12-29": {
+          "cny": 15.2,
+          "usd": null
+        }
+      }
+    },
+    "app:5808100": {
+      "title": "Simple Life (Dad Edition)",
+      "days": {
+        "2026-12-29": {
+          "cny": 11.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5496360": {
+      "title": "花满庄园",
+      "days": {
+        "2026-12-29": {
+          "cny": 16.2,
+          "usd": null
+        }
+      }
+    },
+    "app:4955600": {
+      "title": "Capy of Gods",
+      "days": {
+        "2026-12-29": {
+          "cny": 11.2,
+          "usd": null
+        }
+      }
+    },
+    "app:5411590": {
+      "title": "Your Presence Is Delaying Progress",
+      "days": {
+        "2026-12-29": {
+          "cny": 14.25,
+          "usd": null
+        }
+      }
+    },
+    "app:5804940": {
+      "title": "Off the Wall!",
+      "days": {
+        "2026-12-29": {
+          "cny": 12.75,
+          "usd": null
+        }
+      }
+    },
+    "app:5596320": {
+      "title": "Till the Field",
+      "days": {
+        "2026-12-29": {
+          "cny": 21,
+          "usd": null
+        }
+      }
+    },
+    "app:5672510": {
+      "title": "拆！就是这一张！",
+      "days": {
+        "2026-12-29": {
+          "cny": 10.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5192810": {
+      "title": "Swervle",
+      "days": {
+        "2026-12-29": {
+          "cny": 22.1,
+          "usd": null
+        }
+      }
+    },
+    "app:5767420": {
+      "title": "DISCIPLES OF CANADA 2",
+      "days": {
+        "2026-12-29": {
+          "cny": 9.75,
+          "usd": null
+        }
+      }
+    },
+    "app:5771350": {
+      "title": "LifeSim: Life Simulator",
+      "days": {
+        "2026-12-29": {
+          "cny": 11.4,
+          "usd": null
+        }
+      }
+    },
+    "app:4482970": {
+      "title": "请稍等！熊猫酒店满房了",
+      "days": {
+        "2026-12-29": {
+          "cny": 33.15,
+          "usd": null
+        }
+      }
+    },
+    "app:4671270": {
+      "title": "Data Breach Inc.",
+      "days": {
+        "2026-12-29": {
+          "cny": 13.5,
+          "usd": null
+        }
+      }
+    },
+    "app:5742380": {
+      "title": "团长RPG：战利品与荣耀",
+      "days": {
+        "2026-12-29": {
+          "cny": 13.3,
+          "usd": null
+        }
+      }
+    },
+    "app:5709460": {
+      "title": "Wait Fast",
+      "days": {
+        "2026-12-29": {
+          "cny": 11.7,
+          "usd": null
+        }
+      }
+    },
+    "app:4957170": {
+      "title": "Sea Drifter",
+      "days": {
+        "2026-12-29": {
+          "cny": 3.6,
+          "usd": null
+        }
+      }
+    },
+    "app:3977770": {
+      "title": "Tiara",
+      "days": {
+        "2026-12-29": {
+          "cny": 27.28,
+          "usd": null
+        }
+      }
+    },
+    "app:5822370": {
+      "title": "月光小队",
+      "days": {
+        "2026-12-29": {
+          "cny": 11.7,
+          "usd": null
+        }
+      }
+    },
+    "app:5792520": {
+      "title": "PM: 23-in-1 2D Sprite & Tile Generator Studio",
+      "days": {
+        "2026-12-29": {
+          "cny": 166.4,
+          "usd": null
+        }
+      }
+    },
+    "app:5796000": {
+      "title": "Warlock Arena",
+      "days": {
+        "2026-12-29": {
+          "cny": 11.7,
           "usd": null
         }
       }
